@@ -1,0 +1,54 @@
+h1{
+    margin-left: 690px;
+    font-family:' Calibri'; 
+}
+.addition{
+    margin-left: 500px;
+    color: rgb(81, 80, 163);
+}
+.line {
+    width: 1060px;
+    height: 1.2px;
+    background-color: #1a0d0d;  /* Change color if needed */
+    margin-left: 250px;
+}
+h3{
+    margin-left: 250px;
+    margin-bottom: 9px;
+    padding: 2px;
+}
+p{
+    margin-left: 250px;
+    width: 1060px;
+    
+}
+
+.header{
+    margin-bottom: 1px;
+    
+   
+}
+
+h4{
+    margin-left: 250px;
+    padding: 0.2px;
+   
+}
+.git-link {
+    color: #000;           /* change color if needed */
+    text-decoration: none; 
+    justify-content: end;
+    margin-left: 920px;
+}
+
+.git-link:hover {
+    text-decoration: underline;
+}
+.date{ margin-left: 920px;
+}
+.time{
+     margin-left: 920px;
+}
+.text{
+    margin-left: 920px;
+}
